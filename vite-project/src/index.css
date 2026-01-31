@@ -1,0 +1,48 @@
+@media screen and (max-width:600px) {
+    .menu{
+        flex-direction: column;
+      column-gap: 2px;
+    }
+    .menu ul{
+        
+        background-color:aqua;
+        padding-bottom: 900px;
+        column-gap: 5px;
+        color: white
+
+    }
+    .banner{
+        background-color:blueviolet;
+        
+    }
+    
+    .menu li{
+        font-size: x-large;
+        column-gap: 5px;
+    }
+    
+    .pic{
+        flex-direction: column;
+    }
+    .navbar {
+        font-size: large;
+        flex-direction: column;
+        background-color:white;
+        padding-top:600px;
+        padding-right: 500px;
+       background-color: pink;
+       
+    
+    }
+    .hi{
+       padding-left: 250px;
+        padding-bottom: 80px;
+     
+    }
+    
+
+    
+    .heading{
+        visibility: hidden;
+    }
+}
